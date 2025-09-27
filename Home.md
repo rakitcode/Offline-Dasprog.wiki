@@ -6,7 +6,7 @@ Selamat Berpetualang🚀
 
 ## Daftar Materi
 
-* **[Prerequisite](https://github.com/rakitcode/MiniBootcamp-DasProg/wiki/Prerequisite)**
+* **[Prerequisite](https://github.com/rakitcode/Offline-Dasprog/wiki/Prerequisite)**
 * **[Modul 0 - Pengenalan Bahasa C](https://github.com/rakitcode/Offline-Dasprog/wiki/Modul-0)**
 
 ---
