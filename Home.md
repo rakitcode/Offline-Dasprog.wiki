@@ -1,6 +1,6 @@
-# Selamat Datang di Wiki Bootcamp Dasar C!
+# Selamat Datang di Kelas Dasar Pemrograman C!
 
-Ini adalah pusat dokumentasi dan materi untuk Mini Bootcamp. Silakan gunakan daftar isi di bawah ini untuk memudahkan navigasi ke setiap modul.
+Ini adalah pusat dokumentasi dan materi. Silakan gunakan daftar isi di bawah ini untuk memudahkan navigasi ke setiap modul.
 
 Selamat Berpetualang🚀
 
