@@ -8,6 +8,8 @@ Selamat Berpetualang🚀
 
 * **[Prerequisite](https://github.com/rakitcode/Offline-Dasprog/wiki/Prerequisite)**
 * **[Modul 0 - Pengenalan Bahasa C](https://github.com/rakitcode/Offline-Dasprog/wiki/Modul-0)**
+* **[Modul 1 - Percabangan](https://github.com/rakitcode/Offline-Dasprog/wiki/Modul-1)**
+* **[Modul 2 - Perulangan](https://github.com/rakitcode/Offline-Dasprog/wiki/Modul-2)**
 
 ---
 
