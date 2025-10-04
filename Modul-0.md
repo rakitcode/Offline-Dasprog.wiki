@@ -1,6 +1,6 @@
 <div align="center">
 
-# Modul 0: Pengenalan Pemrograman
+# Modul 0 - Pengenalan Pemrograman
 
 </div>
 
